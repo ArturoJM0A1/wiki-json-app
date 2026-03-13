@@ -1,3 +1,21 @@
+# Wikipedia JSON Explorer
+
+Aplicación web desarrollada con React que consulta datos públicos de Wikipedia mediante su API en formato JSON y permite buscar artículos en tiempo real.
+
+El proyecto muestra cómo consumir APIs públicas, procesar respuestas JSON y renderizar resultados dinámicamente en una interfaz web.
+
+Características
+
+Búsqueda de artículos en Wikipedia
+
+Consumo de API pública con fetch
+
+Renderizado dinámico de resultados
+
+Visualización de título, fragmento del artículo y enlace al contenido original
+
+Interfaz simple enfocada en funcionalidad
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
